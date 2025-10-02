@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Balakrishna 👋
 
-<!--
-**balakrishnabadri25/balakrishnabadri25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final Year B.Tech Student  
+💻 Aspiring Backend Developer  
+🚀 Tech Stack: Java • Spring Boot • SQL • REST APIs  
+📚 Passionate about DSA, system design, and building intelligent backend solutions
 
-Here are some ideas to get you started:
+## 🔧 Projects
+- **Bank Management System** – Spring Boot + MySQL | CRUD operations, user login, transaction tracking
+- **AIOps-Driven Self-Healing Application** – Log analysis, anomaly detection, and automated remediation using backend automation
+- **Course Registration System** – REST APIs, backend logic, SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📈 Goals
+- Master backend development and DSA
+- Land a high-impact backend role as a fresher
+- Build intelligent, scalable systems and contribute to open-source
+
+## 📬 Connect with Me
+- [LinkedIn](https://www.linkedin.com/in/a-balakrishna-8714742b2)
+- [Email](mailto:badribalakrishna8368@gmail.com)
